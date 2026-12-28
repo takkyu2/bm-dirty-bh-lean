@@ -1,0 +1,9 @@
+PalomarSubmission static audit 2026-12-28T15:34:48Z
+PalomarSubmission commit e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+formalization.yaml: version=v0.4 license=Apache-2.0 role=substantive-development result_origin=original sources=12 related=2 targets=31 description_chars=4727
+live ORCID API HTTP 200: 0009-0002-7439-7066 -> Kou Misaki
+comparator.json: challenge=Challenge solution=Solution targets=31 axioms=['propext', 'Classical.choice', 'Quot.sound'] external_kernels=None
+license file: LICENSE
+toolchain: v4.36.0
+manifest packages: 9 (mathlib, plausible, LeanSearchClient, importGraph, proofwidgets, aesop, Qq, batteries, Cli)
+inspect_lean_sources: {"files_checked": 405, "maximum_lines": 10000, "module_required": true, "schema_version": 1} errors=[]

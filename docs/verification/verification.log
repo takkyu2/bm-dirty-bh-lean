@@ -1,0 +1,454 @@
+Standalone preparation 2026-12-28T06:10:49Z
+Filesystem     1024-blocks      Used Available Capacity Mounted on
+/dev/root        506771172 361213656 145541132      72% /
+               total        used        free      shared  buff/cache   available
+Mem:          253695        4988      201053           1       49801      248707
+Swap:              0           0           0
+Standalone project /home/kou/work/lean/bm-dirty-bh-lean/.lake/standalone.dtT562AE
+Dependency snapshot checked, no project artifacts
+Prepared in 21 seconds
+Local verification 2026-12-28T06:11:10Z workspace=/home/kou/work/lean/bm-dirty-bh-lean/.lake/standalone.dtT562AE/.lake/verify.RxfLuXIo
+JOBS=2 LEAN_NUM_THREADS=1 LEAN_IMPORT_WORKERS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONHASHSEED=0
+bubblewrap 0.12.0
+edbc45ca6d36a62a20856a62a2120ca62d736b00bf05327262d5c23acd18bf0a  /opt/palomar/bin/bwrap
+db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00  /home/kou/.elan/toolchains/leanprover--lean4---v4.36.0/bin/lean
+42678ccbc2605e2f892540dc7236e009fdd1224e823d104dfd72725d2f1a52d2  /home/kou/.elan/toolchains/leanprover--lean4---v4.36.0/bin/lake
+8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d5  /home/kou/.elan/toolchains/leanprover--lean4---v4.36.0/bin/leanexport
+2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798  /home/kou/.elan/toolchains/leanprover--lean4---v4.36.0/bin/leanchecker
+55daf430e5adea38453b21798cbdf4cd099f66ec969494022a566a8ae098c00b  /home/kou/.elan/toolchains/leanprover--lean4---v4.36.0/src/lean/lake/Lake/CLI/Check.lean
+PalomarSubmission revision ddcc35916cb3ba495cec18927839d9370e07e5b3
+Fresh project build, dependency cache restored
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Palomar tool fingerprints
+verify_submission 5671baebca65422b9d2d7f76f623aa7c7475f236ffd2d68d1eecef04a333cc9e
+submission_contract 264b7da57bd099b7cd4da15b580b32978671a60b8b396c60920f584176224cc3
+source_requirements 971950a45500ad8ba8c9061eb51716bc1c38f411ff877c447b6de527b23d2c6d
+con-ron v4.37.0-rc2 sha256=ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Apache-2.0 sha256=cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+checkout files=459 bytes=2156109 limit=524288000
+proof, configuration and script inputs=418 sha256=acc9818adfb8d3271c3396ecd0884916a4dedc660f9bc8a1aa7e7802f7326524
+Palomar source rules (local) {'schema_version': 1, 'module_required': True, 'maximum_lines': 10000, 'files_checked': 405}, maximum=858
+Challenge lines=858 bytes=46412
+Solution import closure=403 project modules, independent of Challenge
+matched statement texts=31 private specification slots=31
+proof source declarations with forbidden primitives or extra axioms=0
+formalization.yaml passes Palomar's mechanical metadata contract
+sources status=0 seconds=0.36 largest_child_maxrss_KiB=104736 sampled_tree_rss_KiB=184 sampled_simultaneous_lean=0 samples=1
+dependency Cli 50810f72af7618bee62fe9800dc26e806c188703
+dependency LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+dependency Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+dependency aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+dependency batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+dependency importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+dependency mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+dependency plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+dependency proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+Challenge source dependencies 2 {'source_count': 2, 'dependencies': [{'repository': 'leanprover-community/mathlib4', 'provenance': 'allowlisted'}], 'untrusted_sources': [], 'trust_level': 'high'}
+dependencies status=0 seconds=0.21 largest_child_maxrss_KiB=90260 sampled_tree_rss_KiB=284 sampled_simultaneous_lean=0 samples=1
+✔ [19051/19059] Built DirtyBH.JumpCost (2.6s)
+✔ [19053/19059] Built DirtyBH.JumpLimit (1.9s)
+✔ [19055/19059] Built DirtyBH.JumpLaw (1.9s)
+✔ [19057/19059] Built Solution (2.5s)
+Build completed successfully (19059 jobs).
+build status=0 seconds=840.54 largest_child_maxrss_KiB=3366860 sampled_tree_rss_KiB=4412784 sampled_simultaneous_lean=1 samples=841
+Python 3.12.3
+Linux x86_64
+934808134e5a6978d6d0cfa24780f0196ba5a89d16fbeadf9418146a34c64b91  Challenge.lean
+ac3494f3d6312cfee5071e41703202eae225b982030def971c0c65a87e5ca26a  Solution.lean
+89f883304a519eed000c96a96453fa1d857e86fca30e983a2ae3ef61db7b41fb  comparator.json
+61e4466973527276cfe55b382026d1cc646d44229a84f05530db605a1cfafb96  /home/kou/work/lean/bm-dirty-bh-lean/.lake/standalone.dtT562AE/.lake/verify.RxfLuXIo/build.log
+axioms status=0 seconds=2.06 largest_child_maxrss_KiB=3771944 sampled_tree_rss_KiB=4070036 sampled_simultaneous_lean=1 samples=3
+DirtyBH.local_holes {I : Type} [Fintype I] [DecidableEq I] (v : I → ℝ) (μ : ℝ) (i : I) (m n : DirtyBH.Conf I) :
+  DirtyBH.lower i (DirtyBH.holes m) (DirtyBH.holes n) = DirtyBH.lower i n m ∧
+    DirtyBH.diagE v μ (DirtyBH.holes m) = ∑ j, (v j - μ) + DirtyBH.diagE (-v) (-μ) m
+DirtyBH.thermal_cut {I : Type} [Fintype I] [DecidableEq I] {J : I → I → ℝ} (v : I → ℝ) (μ : ℝ)
+  (hJ : ∀ (i j : I), 0 ≤ J i j) (D : Finset I) (x y : I) (hx : x ∈ D) {β u : ℝ} (hu : 0 ≤ u) (hb : u ≤ β) :
+  have H := DirtyBH.ham v μ J;
+  have K := DirtyBH.ham v μ (DirtyBH.restrictJ D J);
+  |DirtyBH.green H β u x y - if y ∈ D then DirtyBH.green K β u x y else 0| ≤
+    ∑ i,
+      ∑ j,
+        if i ∉ D ∧ j ∈ D then
+          J i j *
+            ((∫ (s : ℝ) in 0..u, DirtyBH.green K β s x j * DirtyBH.green H β (u - s) i y) +
+              ∫ (s : ℝ) in 0..β - u, DirtyBH.green K β (s + u) x j * DirtyBH.green H β (β - s) i y)
+        else 0
+DirtyBH.susceptibility_cut {I : Type} [Fintype I] [DecidableEq I] {J : I → I → ℝ} (v : I → ℝ) (μ : ℝ)
+  (hJ : ∀ (i j : I), 0 ≤ J i j) (D : Finset I) (x y : I) (hx : x ∈ D) {β : ℝ} (hb : 0 ≤ β) :
+  have H := DirtyBH.ham v μ J;
+  have K := DirtyBH.ham v μ (DirtyBH.restrictJ D J);
+  |DirtyBH.susc H β x y - if y ∈ D then DirtyBH.susc K β x y else 0| ≤
+    ∑ i, ∑ j, if i ∉ D ∧ j ∈ D then J i j * (DirtyBH.susc K β x j * DirtyBH.susc H β i y) else 0
+DirtyBH.subgraph_green {I : Type} [Fintype I] [DecidableEq I] {K : Type} [Fintype K] [DecidableEq K] (v : K → ℝ) (μ : ℝ)
+  (J : K → K → ℝ) (D : Finset K) {f : I → K} (hf : Function.Injective f) (hD : ∀ (j : K), j ∈ D ↔ j ∈ Set.range f)
+  {β : ℝ} (hb : 0 ≤ β) (x y : I) :
+  (∀ (u : ℝ),
+      DirtyBH.green (DirtyBH.ham v μ (DirtyBH.restrictJ D J)) β u (f x) (f y) =
+        DirtyBH.green (DirtyBH.ham (v ∘ f) μ fun i j => J (f i) (f j)) β u x y) ∧
+    DirtyBH.susc (DirtyBH.ham v μ (DirtyBH.restrictJ D J)) β (f x) (f y) =
+      DirtyBH.susc (DirtyBH.ham (v ∘ f) μ fun i j => J (f i) (f j)) β x y
+DirtyBH.number_test {I : Type} [Fintype I] [DecidableEq I] {J : I → I → ℝ} (v : I → ℝ) (μ : ℝ)
+  (hJ : ∀ (i j : I), 0 ≤ J i j) (hs : ∀ (i j : I), J i j = J j i) {β η : ℝ} (hb : 0 ≤ β) (he : 0 < η)
+  (hm :
+    have N := fun H => (∑ m, (∑ i, DirtyBH.pop m i) * DirtyBH.heat H β m m) / DirtyBH.part H β;
+    N (DirtyBH.ham v (μ + η) J) - N (DirtyBH.ham v (μ - η) J) ≤ 1 / 2)
+  (x y : I) : DirtyBH.susc (DirtyBH.ham v μ J) β x y ≤ 8 / η
+DirtyBH.susceptibility_tail {I : Type} [Fintype I] [DecidableEq I] {J : I → I → ℝ} (μ : ℝ) (hJ : ∀ (i j : I), 0 ≤ J i j)
+  (hs : ∀ (i j : I), J i j = J j i) {β W η : ℝ} (hb : 0 ≤ β) (hW : 0 < W) (he : 0 < η) (hw : η ≤ W) :
+  have ρ := (ENNReal.ofReal (2 * W))⁻¹ • MeasureTheory.volume.restrict (Set.Icc (-W) W);
+  (MeasureTheory.Measure.pi fun x => ρ).real {v | ∃ x y, 8 / η < DirtyBH.susc (DirtyBH.ham v μ J) β x y} ≤
+    2 * ↑(Fintype.card I) ^ 2 * (η / W)
+DirtyBH.torus_decay {L : ℕ} {W t β : ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 850) (hb : 0 ≤ β) (μ : ℝ) (n : ℕ)
+  (hn : t ≤ W / 2 ^ 64 ∨ 41 ≤ n) (x : DirtyBH.Torus L) :
+  (DirtyBH.sample (DirtyBH.Torus L) W).real
+      {v |
+        ∃ y u,
+          16 ^ n ≤ DirtyBH.radius x y ∧
+            u ∈ Set.Icc 0 β ∧ (2 ^ (10 * 4 ^ n))⁻¹ < DirtyBH.green (DirtyBH.periodic t μ v) β u x y} ≤
+    (2 ^ (40 + 16 * n + 2 ^ n))⁻¹
+DirtyBH.lattice_decay (D : Finset DirtyBH.Site) {W t β : ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 850) (hb : 0 ≤ β)
+  (μ : ℝ) (n : ℕ) (hn : t ≤ W / 2 ^ 64 ∨ 41 ≤ n) (x : ↥D) :
+  (DirtyBH.sample (↥D) W).real
+      {v |
+        ∃ y u,
+          16 ^ n ≤ DirtyBH.gridDist ↑x ↑y ∧
+            u ∈ Set.Icc 0 β ∧ (2 ^ (10 * 4 ^ n))⁻¹ < DirtyBH.green (DirtyBH.latticeBox D t μ v) β u x y} ≤
+    (2 ^ (40 + 16 * n + 2 ^ n))⁻¹
+DirtyBH.body_spectrum {W t : ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 850) (μ : ℝ) (β : ℕ → ℝ)
+  (hb : ∀ (L : ℕ), 0 ≤ β L) :
+  ∀ᵐ (ω : DirtyBH.Site → ℝ) ∂DirtyBH.quenched W,
+    ∀ᶠ (L : ℕ) in Filter.atTop,
+      ∀ (z : ℝ), Module.End.HasEigenvalue (Matrix.toLin' (DirtyBH.sampleBody t μ (β L) ω L)) z → |z| ≤ 5 * ↑L
+DirtyBH.absence_of_odlro {W t : ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 850) (μ : ℝ) (β : ℕ → ℝ)
+  (hb : ∀ (L : ℕ), 0 ≤ β L) :
+  ∀ᵐ (ω : DirtyBH.Site → ℝ) ∂DirtyBH.quenched W,
+    ∀ (ε : ℝ),
+      0 < ε →
+        ∀ᶠ (L : ℕ) in Filter.atTop,
+          ∀ (z : ℝ), Module.End.HasEigenvalue (Matrix.toLin' (DirtyBH.sampleBody t μ (β L) ω L)) z → |z| ≤ ε * ↑L ^ 2
+DirtyBH.finite_cooling (D : Finset DirtyBH.Site) {W t : ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 2 ^ 64) (x : ↥D) :
+  have F := fun β μ => ∫ (v : ↥D → ℝ), DirtyBH.green (DirtyBH.latticeBox D t μ v) β β x x ∂DirtyBH.sample (↥D) W;
+  ∃ f d,
+    (∀ (μ : ℝ), Filter.Tendsto (fun β => F β μ) Filter.atTop (nhds (f μ))) ∧
+      TendstoLocallyUniformlyOn (fun β => deriv (F β)) d Filter.atTop {μ | |μ| < W / 2} ∧
+        ∀ (μ : ℝ), |μ| < W / 2 → HasDerivAt f (d μ) μ
+DirtyBH.central_compressibility {W t : ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 2 ^ 64) :
+  ∃ P n κ,
+    DirtyBH.thermodynamic W t P n ∧
+      Continuous n ∧
+        (∀ (μ : ℝ), HasDerivAt P (n μ) μ) ∧
+          ∀ (μ : ℝ),
+            |μ| < W / 2 →
+              HasDerivAt n (κ μ) μ ∧
+                0 < κ μ ∧
+                  |κ μ - 1 / (2 * W)| ≤ 1 / (2048 * W) ∧
+                    ∀ (s : ℝ),
+                      s = 1 ∨ s = -1 →
+                        Filter.Tendsto (DirtyBH.curvature P μ (n μ) s) (nhdsWithin 0 (Set.Ioi 0)) (nhds (κ μ))
+DirtyBH.four_point {I : Type} [Fintype I] [DecidableEq I] {J : I → I → ℝ} (v : I → ℝ) (μ : ℝ)
+  (hJ : ∀ (i j : I), 0 ≤ J i j) {β u : ℝ} (hu : 0 ≤ u) (hb : u ≤ β) (i j k l : I) :
+  have H := DirtyBH.ham v μ J;
+  |(DirtyBH.heat H (β - u) * DirtyBH.hop i j * DirtyBH.heat H u * DirtyBH.hop k l).trace * DirtyBH.part H β -
+        (DirtyBH.heat H β * DirtyBH.hop i j).trace * (DirtyBH.heat H β * DirtyBH.hop k l).trace| ≤
+    DirtyBH.rawG H β (β - u) i l * DirtyBH.rawG H β u k j
+DirtyBH.charged_spectra {W t : ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 850) (μ : ℝ) (b : Bool) :
+  ∃ A, DirtyBH.chargedSpectrum W t μ b A
+DirtyBH.both_gaps_zero {W t μ : ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 850) (hl : -W - 4 * t < μ)
+  (hr : μ < W + 4 * t) {b : Bool} {A : MeasureTheory.Measure ℝ} (hA : DirtyBH.chargedSpectrum W t μ b A) (d : ℝ)
+  (hd : 0 < d) : 0 < A (Set.Ico 0 d)
+DirtyBH.phase_curvature {I : Type} [Fintype I] [DecidableEq I] {J : I → I → ℝ} (v : I → ℝ) (μ : ℝ)
+  (hJ : ∀ (i j : I), 0 ≤ J i j) (A : I → I → ℝ) {β : ℝ} (hb : 0 < β) :
+  have H := DirtyBH.ham v μ J;
+  HasDerivAt (deriv (DirtyBH.freePhase H J A β)) (DirtyBH.static H β J A A) 0
+DirtyBH.static_stiffness {W t β : ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 850) (μ : ℝ) (hb : 0 < β) :
+  ∀ᵐ (ω : DirtyBH.Site → ℝ) ∂DirtyBH.quenched W,
+    ∀ (a : Bool),
+      Filter.Tendsto (DirtyBH.helicity t μ β a ω) Filter.atTop (nhds 0) ∧
+        ∀ (p : ℕ → ℝ),
+          Filter.Tendsto p Filter.atTop (nhds 0) →
+            Filter.Tendsto (fun L => DirtyBH.transverse t μ β a (p L) ω L) Filter.atTop (nhds 0)
+DirtyBH.two_edge_cut {I : Type} [Fintype I] [DecidableEq I] {J : I → I → ℝ} (v : I → ℝ) (μ : ℝ)
+  (hJ : ∀ (i j : I), 0 ≤ J i j) (hs : ∀ (i j : I), J i j = J j i) (D : Finset I) {u β : ℝ} (hu : 0 ≤ u) (hb : u ≤ β)
+  (i j k l : I) (hi : i ∈ D) (hj : j ∈ D) (hk : k ∈ D) (hl : l ∈ D) :
+  have H := DirtyBH.ham v μ J;
+  have K := DirtyBH.ham v μ (DirtyBH.restrictJ D J);
+  have cost := fun x => ∑ p, ∑ q, if p ∉ D ∧ q ∈ D then J p q * DirtyBH.susc K β x q else 0;
+  |DirtyBH.paired H β u (DirtyBH.hop i j) (DirtyBH.hop k l) -
+        DirtyBH.paired K β u (DirtyBH.hop i j) (DirtyBH.hop k l)| ≤
+    4 * (cost k + cost i)
+DirtyBH.current_limits {W t : ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 850) (μ : ℝ) (a : Bool) :
+  ∃ k c K C,
+    (∀ β ≥ 0,
+        ∀ᵐ (ω : DirtyBH.Site → ℝ) ∂DirtyBH.quenched W,
+          Filter.Tendsto (fun L => DirtyBH.dia t μ β a (DirtyBH.window L ω)) Filter.atTop (nhds (k β))) ∧
+      (∀ u ≥ 0,
+          ∀ β ≥ u,
+            ∀ᵐ (ω : DirtyBH.Site → ℝ) ∂DirtyBH.quenched W,
+              Filter.Tendsto (fun L => DirtyBH.current t μ β u a (DirtyBH.window L ω)) Filter.atTop (nhds (c β u))) ∧
+        Filter.Tendsto k Filter.atTop (nhds K) ∧ ∀ u ≥ 0, Filter.Tendsto (fun β => c β u) Filter.atTop (nhds (C u))
+DirtyBH.optical_measure {W t : ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 850) (μ : ℝ) (a : Bool) :
+  (∃ K R, DirtyBH.transport W t μ a K R) ∧
+    ∀ (K K' : ℝ) (R R' : MeasureTheory.Measure ℝ),
+      DirtyBH.transport W t μ a K R → DirtyBH.transport W t μ a K' R' → K = K' ∧ R = R'
+DirtyBH.zero_transport {W t μ K : ℝ} {a : Bool} {R : MeasureTheory.Measure ℝ} (hW : 0 < W) (ht : 0 < t)
+  (ht' : t ≤ W / 850) (h : DirtyBH.transport W t μ a K R) :
+  (∀ᵐ (E : ℝ) ∂R, 0 < E) ∧
+    MeasureTheory.Integrable (fun E => E⁻¹) R ∧
+      K = 2 * ∫ (E : ℝ), E⁻¹ ∂R ∧
+        MeasureTheory.Integrable (fun E => 1 / E ^ 2) R ∧
+          Filter.Tendsto (DirtyBH.matsubara K R) (nhdsWithin 0 (Set.Ioi 0)) (nhds 0) ∧
+            Filter.Tendsto (fun ν => DirtyBH.matsubara K R ν / ν) (nhdsWithin 0 (Set.Ioi 0)) (nhds 0)
+DirtyBH.inverse_cube {W t μ K : ℝ} {a : Bool} {R : MeasureTheory.Measure ℝ} (hW : 0 < W) (ht : 0 < t)
+  (ht' : t ≤ W / 850) (h : DirtyBH.transport W t μ a K R) :
+  MeasureTheory.Integrable (fun E => 1 / E ^ 3) R ∧
+    Filter.Tendsto (fun ν => DirtyBH.matsubara K R ν / ν ^ 2) (nhdsWithin 0 (Set.Ioi 0))
+        (nhds (2 * ∫ (E : ℝ), 1 / E ^ 3 ∂R)) ∧
+      (0 < K → 0 < 2 * ∫ (E : ℝ), 1 / E ^ 3 ∂R)
+DirtyBH.central_bose_glass {W t μ : ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 2 ^ 64) (hm : |μ| < W / 2) :
+  (∃ P n,
+      DirtyBH.thermodynamic W t P n ∧
+        HasDerivAt P (n μ) μ ∧
+          0 < n μ ∧
+            n μ < 1 ∧
+              ∃ κ,
+                0 < κ ∧
+                  HasDerivAt n κ μ ∧
+                    ∀ (s : ℝ),
+                      s = 1 ∨ s = -1 →
+                        Filter.Tendsto (DirtyBH.curvature P μ (n μ) s) (nhdsWithin 0 (Set.Ioi 0)) (nhds κ)) ∧
+    (∀ (b : Bool), ∃ A, DirtyBH.chargedSpectrum W t μ b A ∧ ∀ (d : ℝ), 0 < d → 0 < A (Set.Ico 0 d)) ∧
+      (∀ (β : ℕ → ℝ),
+          (∀ (L : ℕ), 0 ≤ β L) →
+            ∀ᵐ (ω : DirtyBH.Site → ℝ) ∂DirtyBH.quenched W,
+              ∀ (ε : ℝ),
+                0 < ε →
+                  ∀ᶠ (L : ℕ) in Filter.atTop,
+                    ∀ (z : ℝ),
+                      Module.End.HasEigenvalue (Matrix.toLin' (DirtyBH.sampleBody t μ (β L) ω L)) z →
+                        |z| ≤ ε * ↑L ^ 2) ∧
+        (∀ (β : ℝ),
+            0 < β →
+              ∀ᵐ (ω : DirtyBH.Site → ℝ) ∂DirtyBH.quenched W,
+                ∀ (a : Bool),
+                  Filter.Tendsto (DirtyBH.helicity t μ β a ω) Filter.atTop (nhds 0) ∧
+                    ∀ (p : ℕ → ℝ),
+                      Filter.Tendsto p Filter.atTop (nhds 0) →
+                        Filter.Tendsto (fun L => DirtyBH.transverse t μ β a (p L) ω L) Filter.atTop (nhds 0)) ∧
+          ∀ (a : Bool),
+            ∃ K R,
+              DirtyBH.transport W t μ a K R ∧
+                0 < K ∧
+                  (∀ᵐ (E : ℝ) ∂R, 0 < E) ∧
+                    MeasureTheory.Integrable (fun E => E⁻¹) R ∧
+                      K = 2 * ∫ (E : ℝ), E⁻¹ ∂R ∧
+                        MeasureTheory.Integrable (fun E => 1 / E ^ 3) R ∧
+                          0 < 2 * ∫ (E : ℝ), 1 / E ^ 3 ∂R ∧
+                            Filter.Tendsto (fun ν => DirtyBH.matsubara K R ν / ν ^ 2) (nhdsWithin 0 (Set.Ioi 0))
+                                (nhds (2 * ∫ (E : ℝ), 1 / E ^ 3 ∂R)) ∧
+                              Filter.Tendsto (fun ν => DirtyBH.matsubara K R ν / ν) (nhdsWithin 0 (Set.Ioi 0)) (nhds 0)
+DirtyBH.optical_upper {W t μ K : ℝ} {a : Bool} {R : MeasureTheory.Measure ℝ} (hW : 0 < W) (ht : 0 < t)
+  (ht' : t ≤ W / 850) (h : DirtyBH.transport W t μ a K R) :
+  MeasureTheory.IsFiniteMeasure (DirtyBH.optical R) ∧
+    (DirtyBH.optical R).real Set.univ = Real.pi * K / 2 ∧
+      (∀ (ν : ℝ), DirtyBH.matsubara K R ν = 2 / Real.pi * ∫ (E : ℝ), ν ^ 2 / (E ^ 2 + ν ^ 2) ∂DirtyBH.optical R) ∧
+        (∀ (B : ℝ),
+            0 < B →
+              ∃ C,
+                0 < C ∧
+                  ∀ᶠ (r : ℝ) in nhdsWithin 0 (Set.Ioi 0),
+                    (DirtyBH.optical R).real (Set.Ioc 0 (B * r)) ≤ C * r ^ 3 * Real.log r⁻¹ ^ 41) ∧
+          ∀ (x y δ : ℝ),
+            0 < x → x < y → 0 < δ → ∀ᶠ (r : ℝ) in nhdsWithin 0 (Set.Ioi 0), DirtyBH.band W x y R r ≤ r ^ (3 - δ)
+DirtyBH.dipole_lower {W t μ : ℝ} {a : Bool} {R : MeasureTheory.Measure ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 850)
+  {K x y : ℝ} (h : DirtyBH.transport W t μ a K R) (hx : 0 < x) (hy : x < y) :
+  ∃ s ζ,
+    0 < s ∧
+      0 < ζ ∧
+        ζ < 1 ∧
+          ∀ (r : ℝ),
+            0 < r →
+              ∀ (m : ℕ),
+                ∃ k g,
+                  (∀ (i : Fin k), 0 < (g i).2) ∧
+                    ∑ i, |(g i).1| = 8 ^ (m + 1) ∧
+                      (∀ (E : ℝ),
+                          ∑ i, (g i).1 * Real.exp (-E * (g i).2) =
+                            (4 * Real.exp (-E * (s / r)) * (1 - Real.exp (-E * (s / r)))) ^ (m + 1)) ∧
+                        ∀ (n : ℕ),
+                          4 ≤ n ∧ (t ≤ W / 2 ^ 64 ∨ 41 ≤ n) →
+                            Real.pi *
+                                ((∫ (v : DirtyBH.ProbeBox (n + 1) → ℝ),
+                                      DirtyBH.boxProbe g t μ a n v ^ 2 ∂DirtyBH.sample (DirtyBH.ProbeBox (n + 1)) W) /
+                                    DirtyBH.probeVolume n -
+                                  65 * DirtyBH.probeVolume n * 8 ^ (m + 1) * (2 ^ 2 ^ n)⁻¹) ≤
+                              4 * (s / r) * (DirtyBH.band W x y R r + ζ ^ m * (Real.pi * K / 2))
+DirtyBH.optical_holes {W t μ K K' : ℝ} {a : Bool} {R R' : MeasureTheory.Measure ℝ} (hW : 0 < W) (ht : 0 < t)
+  (ht' : t ≤ W / 850) (h : DirtyBH.transport W t μ a K R) (h' : DirtyBH.transport W t (-μ) a K' R') : K = K' ∧ R = R'
+DirtyBH.finite_gap_tail {I : Type} [Fintype I] [DecidableEq I] {J : I → I → ℝ} (μ : ℝ) (hJ : ∀ (i j : I), 0 ≤ J i j)
+  (hs : ∀ (i j : I), J i j = J j i) {W G : ℝ} (hW : 0 < W) (hg : 0 < G) (hw : G ≤ W) :
+  (DirtyBH.sample I W).real
+      {v |
+        ¬∃ U e i,
+            ↑U⁻¹ = Matrix.transpose ↑U ∧
+              DirtyBH.ham v μ J = ↑U * Matrix.diagonal e * ↑U⁻¹ ∧ ∀ (j : DirtyBH.Conf I), j ≠ i → e i + G ≤ e j} ≤
+    ↑(Fintype.card I) ^ 2 * (G / W)
+DirtyBH.doublet_contrast {I : Type} [Fintype I] [DecidableEq I] {J : I → I → ℝ} {v : I → ℝ} {μ : ℝ}
+  (hJ : ∀ (a b : I), 0 ≤ J a b) {U : (DirtyBH.Mat I)ˣ} {e q : DirtyBH.Conf I → ℝ} (hu : ↑U⁻¹ = Matrix.transpose ↑U)
+  (he : DirtyBH.ham v μ J = ↑U * Matrix.diagonal e * ↑U⁻¹)
+  (hq : ∀ (m i : DirtyBH.Conf I), ↑U m i ≠ 0 → ∑ x, DirtyBH.pop m x = q i) {j k : DirtyBH.Conf I} (hs : q k = q j)
+  (hk : e j < e k) {g d C : ℝ} (hg : 0 < g) (hd : e k - e j ≤ d ^ 2 * g) (hd₀ : 0 ≤ d) (hd₁ : d ≤ 1)
+  (hr : ∀ (l : DirtyBH.Conf I), l ≠ j → l ≠ k → q l = q j → e j + g ≤ e l) (F : DirtyBH.Conf I → ℝ)
+  (hf : ∀ (m : DirtyBH.Conf I), |F m| ≤ C) (hc : 0 ≤ C) (x : I) :
+  have A := ↑U⁻¹ * Matrix.diagonal F * ↑U;
+  have N := ↑U⁻¹ * DirtyBH.hop x x * ↑U;
+  N j k ^ 2 * |A k k - A j j| ≤ 2 * |A j k| + 3 * d * C
+DirtyBH.optical_laws {W t μ : ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 850) (hl : -W - 4 * t < μ)
+  (hr : μ < W + 4 * t) (a : Bool) :
+  ∃ K R,
+    DirtyBH.transport W t μ a K R ∧
+      0 < K ∧
+        ∀ (x y : ℝ),
+          0 < x →
+            x < y →
+              (∀ᶠ (r : ℝ) in nhdsWithin 0 (Set.Ioi 0), 0 < DirtyBH.band W x y R r) ∧
+                Filter.Tendsto (fun r => Real.log (DirtyBH.band W x y R r) / Real.log r) (nhdsWithin 0 (Set.Ioi 0))
+                    (nhds 3) ∧
+                  Filter.Tendsto (fun r => Real.log (DirtyBH.conductivity W x y R r) / Real.log r)
+                    (nhdsWithin 0 (Set.Ioi 0)) (nhds 2)
+DirtyBH.open_compressibility {W t : ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 850) :
+  ∃ P n κ,
+    DirtyBH.thermodynamic W t P n ∧
+      Continuous n ∧
+        (∀ (μ : ℝ), HasDerivAt P (n μ) μ) ∧
+          ∀ (μ : ℝ),
+            -W - 4 * t < μ →
+              μ < W + 4 * t →
+                0 < n μ ∧
+                  n μ < 1 ∧
+                    HasDerivAt n (κ μ) μ ∧
+                      0 < κ μ ∧
+                        ∀ (s : ℝ),
+                          s = 1 ∨ s = -1 →
+                            Filter.Tendsto (DirtyBH.curvature P μ (n μ) s) (nhdsWithin 0 (Set.Ioi 0)) (nhds (κ μ))
+DirtyBH.bose_glass {W t μ : ℝ} (hW : 0 < W) (ht : 0 < t) (ht' : t ≤ W / 850) (hl : -W - 4 * t < μ)
+  (hr : μ < W + 4 * t) :
+  (∃ P n,
+      DirtyBH.thermodynamic W t P n ∧
+        HasDerivAt P (n μ) μ ∧
+          0 < n μ ∧
+            n μ < 1 ∧
+              ∃ κ,
+                0 < κ ∧
+                  HasDerivAt n κ μ ∧
+                    ∀ (s : ℝ),
+                      s = 1 ∨ s = -1 →
+                        Filter.Tendsto (DirtyBH.curvature P μ (n μ) s) (nhdsWithin 0 (Set.Ioi 0)) (nhds κ)) ∧
+    (∀ (b : Bool), ∃ A, DirtyBH.chargedSpectrum W t μ b A ∧ ∀ (d : ℝ), 0 < d → 0 < A (Set.Ico 0 d)) ∧
+      (∀ (β : ℕ → ℝ),
+          (∀ (L : ℕ), 0 ≤ β L) →
+            ∀ᵐ (ω : DirtyBH.Site → ℝ) ∂DirtyBH.quenched W,
+              ∀ (ε : ℝ),
+                0 < ε →
+                  ∀ᶠ (L : ℕ) in Filter.atTop,
+                    ∀ (z : ℝ),
+                      Module.End.HasEigenvalue (Matrix.toLin' (DirtyBH.sampleBody t μ (β L) ω L)) z →
+                        |z| ≤ ε * ↑L ^ 2) ∧
+        (∀ (β : ℝ),
+            0 < β →
+              ∀ᵐ (ω : DirtyBH.Site → ℝ) ∂DirtyBH.quenched W,
+                ∀ (a : Bool),
+                  Filter.Tendsto (DirtyBH.helicity t μ β a ω) Filter.atTop (nhds 0) ∧
+                    ∀ (p : ℕ → ℝ),
+                      Filter.Tendsto p Filter.atTop (nhds 0) →
+                        Filter.Tendsto (fun L => DirtyBH.transverse t μ β a (p L) ω L) Filter.atTop (nhds 0)) ∧
+          ∀ (a : Bool),
+            ∃ K R,
+              DirtyBH.transport W t μ a K R ∧
+                0 < K ∧
+                  (∀ᵐ (E : ℝ) ∂R, 0 < E) ∧
+                    MeasureTheory.Integrable (fun E => E⁻¹) R ∧
+                      K = 2 * ∫ (E : ℝ), E⁻¹ ∂R ∧
+                        MeasureTheory.Integrable (fun E => 1 / E ^ 3) R ∧
+                          0 < 2 * ∫ (E : ℝ), 1 / E ^ 3 ∂R ∧
+                            Filter.Tendsto (fun ν => DirtyBH.matsubara K R ν / ν ^ 2) (nhdsWithin 0 (Set.Ioi 0))
+                                (nhds (2 * ∫ (E : ℝ), 1 / E ^ 3 ∂R)) ∧
+                              Filter.Tendsto (DirtyBH.matsubara K R) (nhdsWithin 0 (Set.Ioi 0)) (nhds 0) ∧
+                                Filter.Tendsto (fun ν => DirtyBH.matsubara K R ν / ν) (nhdsWithin 0 (Set.Ioi 0))
+                                    (nhds 0) ∧
+                                  (¬∃ c,
+                                        0 < c ∧
+                                          ∀ᶠ (ν : ℝ) in nhdsWithin 0 (Set.Ioi 0), c ≤ DirtyBH.matsubara K R ν / ν) ∧
+                                    MeasureTheory.IsFiniteMeasure (DirtyBH.optical R) ∧
+                                      (DirtyBH.optical R).real Set.univ = Real.pi * K / 2 ∧
+                                        ∀ (x y : ℝ),
+                                          0 < x →
+                                            x < y →
+                                              (∀ᶠ (r : ℝ) in nhdsWithin 0 (Set.Ioi 0), 0 < DirtyBH.band W x y R r) ∧
+                                                Filter.Tendsto (fun r => Real.log (DirtyBH.band W x y R r) / Real.log r)
+                                                    (nhdsWithin 0 (Set.Ioi 0)) (nhds 3) ∧
+                                                  Filter.Tendsto
+                                                    (fun r => Real.log (DirtyBH.conductivity W x y R r) / Real.log r)
+                                                    (nhdsWithin 0 (Set.Ioi 0)) (nhds 2)
+'DirtyBH.local_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.thermal_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.susceptibility_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.subgraph_green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.number_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.susceptibility_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.torus_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.lattice_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.body_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.absence_of_odlro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.finite_cooling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.central_compressibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.four_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.charged_spectra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.both_gaps_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.phase_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.static_stiffness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.two_edge_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.current_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.optical_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.zero_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.inverse_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.central_bose_glass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.optical_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.dipole_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.optical_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.finite_gap_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.doublet_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.optical_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.open_compressibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirtyBH.bose_glass' depends on axioms: [propext, Classical.choice, Quot.sound]
+#check verified types=31
+#print axioms checked=31 standard whitelist only, sha256=387c8b123a5c101655dd0e257bf9a171e202e238bf69f797c933235c0d963764
+VM-only external kernel configuration {'con-ron': ['/opt/palomar/bin/con-ron', '--jobs=2', '--verified']}
+Resolving dependencies
+Building Challenge
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, DirtyBH.local_holes, DirtyBH.thermal_cut, DirtyBH.susceptibility_cut, DirtyBH.subgraph_green, DirtyBH.number_test, DirtyBH.susceptibility_tail, DirtyBH.torus_decay, DirtyBH.lattice_decay, DirtyBH.body_spectrum, DirtyBH.absence_of_odlro, DirtyBH.finite_cooling, DirtyBH.central_compressibility, DirtyBH.four_point, DirtyBH.charged_spectra, DirtyBH.both_gaps_zero, DirtyBH.phase_curvature, DirtyBH.static_stiffness, DirtyBH.two_edge_cut, DirtyBH.current_limits, DirtyBH.optical_measure, DirtyBH.zero_transport, DirtyBH.inverse_cube, DirtyBH.central_bose_glass, DirtyBH.optical_upper, DirtyBH.dipole_lower, DirtyBH.optical_holes, DirtyBH.finite_gap_tail, DirtyBH.doublet_contrast, DirtyBH.optical_laws, DirtyBH.open_compressibility, DirtyBH.bose_glass, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (19056 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, DirtyBH.local_holes, DirtyBH.thermal_cut, DirtyBH.susceptibility_cut, DirtyBH.subgraph_green, DirtyBH.number_test, DirtyBH.susceptibility_tail, DirtyBH.torus_decay, DirtyBH.lattice_decay, DirtyBH.body_spectrum, DirtyBH.absence_of_odlro, DirtyBH.finite_cooling, DirtyBH.central_compressibility, DirtyBH.four_point, DirtyBH.charged_spectra, DirtyBH.both_gaps_zero, DirtyBH.phase_curvature, DirtyBH.static_stiffness, DirtyBH.two_edge_cut, DirtyBH.current_limits, DirtyBH.optical_measure, DirtyBH.zero_transport, DirtyBH.inverse_cube, DirtyBH.central_bose_glass, DirtyBH.optical_upper, DirtyBH.dipole_lower, DirtyBH.optical_holes, DirtyBH.finite_gap_tail, DirtyBH.doublet_contrast, DirtyBH.optical_laws, DirtyBH.open_compressibility, DirtyBH.bose_glass, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+Solution export con-ron sha256=28dfe1c563a42ca021c2e607867e7c2ead559cd50cab3f91768fec8e9d651762
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 68366 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Solution export leanchecker sha256=28dfe1c563a42ca021c2e607867e7c2ead559cd50cab3f91768fec8e9d651762
+Lean default kernel accepts the solution
+Your solution is okay!
+comparator status=0 seconds=185.98 largest_child_maxrss_KiB=1187168 sampled_tree_rss_KiB=7459116 sampled_simultaneous_lean=0 samples=186
+con-ron first_to_last_s=15.01 sampled_rss_KiB=567988 samples=16
+leanchecker first_to_last_s=108.07 sampled_rss_KiB=1034260 samples=109
+leanexport first_to_last_s=34.02 sampled_rss_KiB=7344532 samples=29
+Both kernels received the same solution export 28dfe1c563a42ca021c2e607867e7c2ead559cd50cab3f91768fec8e9d651762
+Local verification passed 2026-12-28T06:28:19Z total_seconds=1029
+verification status=0 seconds=1028.99 largest_child_maxrss_KiB=3771944 sampled_tree_rss_KiB=7478824 sampled_simultaneous_lean=1 samples=1029
+con-ron first_to_last_s=15.01 sampled_rss_KiB=598648 samples=16
+leanchecker first_to_last_s=108.07 sampled_rss_KiB=1007632 samples=109
+leanexport first_to_last_s=34.03 sampled_rss_KiB=7344532 samples=29
+4c976e7a1fe96a3bce07a5dcb14a1a836f22a6bce44990295479186cb8566ebe  /home/kou/work/lean/bm-dirty-bh-lean/.lake/standalone.dtT562AE/.lake/checkout.after
+Standalone verification passed 2026-12-28T06:28:19Z including_preparation_seconds=1050

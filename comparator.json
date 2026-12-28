@@ -1,0 +1,42 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DirtyBH.local_holes",
+    "DirtyBH.thermal_cut",
+    "DirtyBH.susceptibility_cut",
+    "DirtyBH.subgraph_green",
+    "DirtyBH.number_test",
+    "DirtyBH.susceptibility_tail",
+    "DirtyBH.torus_decay",
+    "DirtyBH.lattice_decay",
+    "DirtyBH.body_spectrum",
+    "DirtyBH.absence_of_odlro",
+    "DirtyBH.finite_cooling",
+    "DirtyBH.central_compressibility",
+    "DirtyBH.four_point",
+    "DirtyBH.charged_spectra",
+    "DirtyBH.both_gaps_zero",
+    "DirtyBH.phase_curvature",
+    "DirtyBH.static_stiffness",
+    "DirtyBH.two_edge_cut",
+    "DirtyBH.current_limits",
+    "DirtyBH.optical_measure",
+    "DirtyBH.zero_transport",
+    "DirtyBH.inverse_cube",
+    "DirtyBH.central_bose_glass",
+    "DirtyBH.optical_upper",
+    "DirtyBH.dipole_lower",
+    "DirtyBH.optical_holes",
+    "DirtyBH.finite_gap_tail",
+    "DirtyBH.doublet_contrast",
+    "DirtyBH.optical_laws",
+    "DirtyBH.open_compressibility",
+    "DirtyBH.bose_glass"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

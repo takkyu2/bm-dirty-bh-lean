@@ -1,0 +1,561 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Bose Glass and Quadratic Scaling of Band-Averaged Optical Conductivity in the Two-Dimensional Disordered Hard-Core Bose–Hubbard Model",
+    "description": "We formally establish the existence of a compressible, gapless, non-condensed Bose glass phase and Mott-type low-frequency optical scaling in the two-dimensional hard-core Bose–Hubbard model with independent uniform on-site disorder on the square lattice, working directly in the full grand-canonical Gibbs trace without Jordan–Wigner reduction, magnetic flux, or nearest-neighbor density interactions. On finite L × L periodic tori Λ_L = (ℤ/Lℤ)² cut from a single infinite disorder draw ω ∈ [-W, W]^(ℤ²) (law ℙ_W, independent uniform on [-W, W], W > 0) and on arbitrary induced finite subgraphs of ℤ², the Hamiltonian is H = ∑_i (v_i - μ) n_i - t ∑_{⟨i,j⟩} (b†_i b_j + b†_j b_i) acting on the full 2^|I|-dimensional occupation basis (hard-core occupation n_i ∈ {0, 1}, unit lattice spacing, unit charge, ℏ = k_B = 1). Throughout the strong-disorder open band 0 < t/W ≤ 1/850 and -W - 4t < μ < W + 4t, taking the infinite-volume limit L → ∞ at fixed inverse temperature β > 0 first, then cooling β → ∞, and finally taking the low-frequency limit ν ↓ 0 or r ↓ 0, the flagship theorem DirtyBH.bose_glass and its 30 companion theorems establish: (1) Thermodynamic pressure and strict compressibility (open_compressibility, central_compressibility, finite_cooling): at each β > 0, almost surely simultaneously for all μ ∈ ℝ, the per-site pressure P_L(β, μ) = (log Z_L)/(β L²) and occupation n_L(β, μ) converge to p_β(μ) and m_β(μ) with p'_β = m_β, which cool as β → ∞ to P(μ) and continuous n(μ) = P'(μ); on the entire open band -W - 4t < μ < W + 4t, the filling satisfies 0 < n(μ) < 1 and the compressibility κ(μ) = n'(μ) exists, is strictly positive and finite, and equals both one-sided point curvatures lim_{h ↓ 0} (2/h²)[P(μ + sh) - P(μ) - s h n(μ)] (s = ±1), while in the central regime t/W ≤ 2⁻⁶⁴ and |μ| < W/2 it satisfies the quantitative bound |κ(μ) - 1/(2W)| ≤ 1/(2048 W); (2) Vanishing particle and hole gaps and absence of Bose–Einstein condensation (charged_spectra, both_gaps_zero, body_spectrum, absence_of_odlro): the spatially averaged local particle-addition and particle-removal correlations yield finite nonnegative spectral measures A_± supported on [0, ∞) assigning strictly positive mass A_±([0, d)) > 0 for every d > 0, while for any pre-specified sequence β_L ≥ 0, almost surely every eigenvalue z of the one-body density matrix satisfies |z| ≤ 5L eventually (hence |z| ≤ ε L² for every ε > 0, ruling out macroscopic condensation / ODLRO); (3) Vanishing static stiffness and Drude weight (phase_curvature, static_stiffness, current_limits, optical_measure, zero_transport, inverse_cube): on both coordinate axes, at every fixed β > 0, almost surely both the one-turn Peierls helicity modulus and every joint long-wavelength transverse response (L → ∞, p_L → 0) converge to 0; the area-normalized diamagnetic contact K and full current spectral measure R (supported on (0, ∞), invariant under μ ↦ -μ by optical_holes) exist uniquely, satisfy K > 0, the exact sum rule K = 2 ∫ E⁻¹ dR(E), vanishing Drude weight D = lim_{ν ↓ 0} F_ν = 0, vanishing linear imaginary-frequency slope lim_{ν ↓ 0} F_ν / ν = 0 (ruling out any positive linear metallic lower bound), and finite third inverse moment ∫ E⁻³ dR(E) < ∞ yielding F_ν / ν² → 2 ∫ E⁻³ dR(E) > 0; (4) Mott-type low-frequency optical scaling (optical_upper, dipole_lower, optical_laws): the positive-frequency conductivity measure dλ(E) = (π/E) dR(E) has total weight λ((0, ∞)) = π K / 2, obeys the cumulative upper bound λ((0, B r]) ≤ C_B r³ (log r⁻¹)⁴¹ for small r > 0, and on every fixed-ratio open frequency band (x W r, y W r) (0 < x < y) satisfies λ((x W r, y W r)) > 0 eventually, log λ((x W r, y W r)) / log r → 3, and log[λ((x W r, y W r)) / ((y - x) W r)] / log r → 2 as r ↓ 0. Supporting theorems isolate the two-replica thermal Green-function and susceptibility cut inequalities (thermal_cut, susceptibility_cut, subgraph_green, four_point, two_edge_cut), the thermal particle-number susceptibility test and full-box tail (number_test, susceptibility_tail), multiscale Green-function decay on tori and arbitrary finite subgraphs (torus_decay, lattice_decay), finite-volume neutral-inclusive spectral gap tail (finite_gap_tail), and isolated-doublet diagonal contrast bound (doublet_contrast). Pointwise real-axis conductivity exponents, absolute continuity of λ, exact logarithmic prefactors, positive-temperature DC limits, finite on-site interaction U, band endpoints μ = ±(W + 4t), and weak disorder t/W > 1/850 lie outside the claims. All 31 comparison targets in DirtyBH are proved from first principles in Lean 4.36.0 using only Lean's three standard axioms and were verified locally on x86_64 Linux by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Bose Glass and Quadratic Scaling of Band-Averaged Optical Conductivity in the Two-Dimensional Disordered Hard-Core Bose–Hubbard Model",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained formal proof establishing the compressible Bose glass phase and Mott-type low-frequency band-averaged optical scaling in the two-dimensional strongly disordered hard-core Bose–Hubbard model across the full open band -W - 4t < μ < W + 4t for 0 < t/W ≤ 1/850. Key proof components include two-replica switching inequalities for normalized Green functions, susceptibilities, four-point correlations, and two-edge current correlators with exterior diagonal cancellation; a thermal particle-number swing test yielding full-box susceptibility tail bounds; scalar Schur-elimination barrier contours with fractional-moment averaging and two-stage warmup/bridge coarsening launching 16-fold multiscale Green-function decay at t/W ≤ 1/850; Gershgorin row-sum spectral bounds ruling out macroscopic one-body eigenvalues; thermal double-commutator occupation-slack bounds and finite-volume charge-transition wells establishing strict compressibility throughout the open band; Laplace-transform spectral reconstruction and chemical-potential reweighting proving vanishing particle and hole gaps; Peierls Ward identities and spatial second-moment bounds establishing vanishing static stiffness, Drude weight, and linear imaginary-frequency response; canonical-sector polarization tail decay O(u⁻² (log u)⁴¹) giving both integrability of E⁻³ and cumulative optical upper bounds O(r³ (log r⁻¹)⁴¹); and a periodic variational dipole transfer combined with finite-volume neutral-inclusive gap tails, relative crossing continuation, and an isolated-doublet diagonal contrast inequality establishing optical mass exponent 3 and band-averaged conductivity exponent 2. See docs/Proof.md for the complete proof guide."
+    },
+    {
+      "title": "Boson localization and the superfluid-insulator transition",
+      "authors": [
+        {
+          "name": "Matthew P. A. Fisher"
+        },
+        {
+          "name": "Peter B. Weichman"
+        },
+        {
+          "name": "G. Grinstein"
+        },
+        {
+          "name": "Daniel S. Fisher"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.40.546",
+      "location": "Physical Review B 40, 546–570 (1989)",
+      "note": "Foundational phase diagram and scaling theory of the disordered Bose–Hubbard model introducing the compressible, gapless, non-superfluid Bose glass phase. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Anderson localization and interactions in one-dimensional metals",
+      "authors": [
+        {
+          "name": "T. Giamarchi"
+        },
+        {
+          "name": "H. J. Schulz"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.37.325",
+      "location": "Physical Review B 37, 325–340 (1988)",
+      "note": "Foundational renormalization-group study of disorder and interactions in one-dimensional bosons and fermions. No result from this paper is assumed."
+    },
+    {
+      "title": "Absence of a Direct Superfluid to Mott Insulator Transition in Disordered Bose Systems",
+      "authors": [
+        {
+          "name": "L. Pollet"
+        },
+        {
+          "name": "N. V. Prokof'ev"
+        },
+        {
+          "name": "B. V. Svistunov"
+        },
+        {
+          "name": "M. Troyer"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.103.140402",
+      "location": "Physical Review Letters 103, 140402 (2009)",
+      "note": "Theorem of inclusions and quantum Monte Carlo evidence for the intervening Bose glass phase in disordered bosonic lattice models. No result from this paper is assumed."
+    },
+    {
+      "title": "Conduction in non-crystalline systems: I. Localized electronic states in disordered systems",
+      "authors": [
+        {
+          "name": "N. F. Mott"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1080/14786436808223200",
+      "location": "The Philosophical Magazine 17, 1259–1268 (1968)",
+      "note": "Heuristic resonant-pair derivation of the ω² low-frequency ac-conductivity scaling in localized systems (see also N. F. Mott, Philos. Mag. 22, 7–29 (1970), doi:10.1080/14786437008228147). No result from this paper is assumed."
+    },
+    {
+      "title": "Kinetics of a quantum particle in a one-dimensional random potential",
+      "authors": [
+        {
+          "name": "V. L. Berezinskii"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "location": "Soviet Physics JETP 38, 620–627 (1974); Zh. Eksp. Teor. Fiz. 65, 1251–1266 (1973)",
+      "note": "Diagrammatic analysis of the ω² log²(1/ω) low-frequency optical conductivity in one-dimensional disordered systems. No result from this paper is assumed."
+    },
+    {
+      "title": "On Mott's formula for the ac-conductivity in the Anderson model",
+      "authors": [
+        {
+          "name": "Abel Klein"
+        },
+        {
+          "name": "Olivier Lenoble"
+        },
+        {
+          "name": "Peter Müller"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.4007/annals.2007.166.549",
+      "location": "Annals of Mathematics 166, 549–577 (2007)",
+      "note": "Rigorous mathematical-physics upper bound for the ac-conductivity measure in the non-interacting single-particle Anderson model. Here we establish two-sided low-frequency band exponents for a genuinely interacting two-dimensional many-body hard-core boson model; no theorem from this paper is assumed."
+    },
+    {
+      "title": "On the Mott formula for the ac conductivity and binary correlators in the strong localization regime of disordered systems",
+      "authors": [
+        {
+          "name": "Werner Kirsch"
+        },
+        {
+          "name": "Olivier Lenoble"
+        },
+        {
+          "name": "Leonid Pastur"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1088/0305-4470/36/49/003",
+      "location": "Journal of Physics A: Mathematical and General 36, 12157–12180 (2003)",
+      "note": "Heuristic dilute-well derivation of Mott's ac-conductivity scaling and analysis of binary correlators for one-particle random Schrödinger operators. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Decay of correlations and absence of superfluidity in the disordered Tonks–Girardeau gas",
+      "authors": [
+        {
+          "name": "Robert Seiringer"
+        },
+        {
+          "name": "Simone Warzel"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1088/1367-2630/18/3/035002",
+      "location": "New Journal of Physics 18, 035002 (2016)",
+      "note": "Rigorous correlation decay and absence of BEC/superfluidity in one-dimensional hard-core bosons via free-fermion mapping, which is unavailable in two dimensions. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Low-Energy Fock-Space Localization for Attractive Hard-Core Particles in Disorder",
+      "authors": [
+        {
+          "name": "Vincent Beaud"
+        },
+        {
+          "name": "Simone Warzel"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s00023-017-0591-0",
+      "location": "Annales Henri Poincaré 18, 3143–3166 (2017)",
+      "note": "Rigorous low-energy many-body localization analysis for disordered hard-core spin/boson models. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Localization at large disorder and at extreme energies: An elementary derivation",
+      "authors": [
+        {
+          "name": "Michael Aizenman"
+        },
+        {
+          "name": "Stanislav Molchanov"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF02099760",
+      "location": "Communications in Mathematical Physics 157, 245–278 (1993)",
+      "note": "Foundational fractional-moment method for single-particle Anderson localization. All fractional-moment estimates for our scalar Schur-elimination majorant are proved from first principles in Lean."
+    },
+    {
+      "title": "Absence of diffusion in the Anderson tight binding model for large disorder or low energy",
+      "authors": [
+        {
+          "name": "Jürg Fröhlich"
+        },
+        {
+          "name": "Thomas Spencer"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01209475",
+      "location": "Communications in Mathematical Physics 88, 151–184 (1983)",
+      "note": "Foundational multiscale analysis for Anderson localization. All multiscale induction bounds for the many-body thermal Green function are proved from first principles in Lean."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/bm-cylinder-z-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization (Zenodo Concept DOI https://doi.org/10.5281/zenodo.25695899) whose verification script layout, pinned dependency configuration, and metadata structure informed this standalone package. Zero Lean proof code or compiled dependencies are shared."
+    },
+    {
+      "id": "https://github.com/takkyu2/holsm-counting-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization (Zenodo Concept DOI https://doi.org/10.5281/zenodo.25667914) from which the single-pass verification runner pattern in scripts/verify.sh and scripts/audit.py was adapted. Zero Lean proof code or compiled dependencies are shared."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.dis-nn"
+    ],
+    "msc2020": [
+      "82B44",
+      "82B10"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0 on an x86_64 Linux verification host.",
+        "prompting_notes": "The author specified the disordered hard-core Bose–Hubbard model, target Bose glass and low-frequency optical theorems, order-of-limits conventions, non-circularity and standard-axiom constraints, and verification protocol. OpenAI Codex developed the formal Lean proofs and Linux verification scripts; standalone English documentation and release metadata were subsequently audited."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All 31 comparison targets listed in comparator.json and their complete 403-module proof import closure (Solution.lean and 402 modules under DirtyBH/) are proved with zero sorry placeholders and no import of Challenge.lean. Challenge.lean imports only Mathlib, shares its public definition preamble verbatim with DirtyBH/{Statement,Model,States,Thermodynamics,Spectra,Peierls,Twist,Current,Lehmann,Window,Probe}.lean, and declares 31 private statement-only axioms spec_* passed directly to 31 public theorems of matching types; these private declarations are absent from Solution.lean and excluded from permitted_axioms.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "DirtyBH.local_holes",
+        "file": "DirtyBH/Conjugation.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.thermal_cut",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.susceptibility_cut",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.subgraph_green",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.number_test",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.susceptibility_tail",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.torus_decay",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.lattice_decay",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.body_spectrum",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.absence_of_odlro",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.finite_cooling",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.central_compressibility",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.four_point",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.charged_spectra",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.both_gaps_zero",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.phase_curvature",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.static_stiffness",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.two_edge_cut",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.current_limits",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.optical_measure",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.zero_transport",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.inverse_cube",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.central_bose_glass",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.optical_upper",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.dipole_lower",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.optical_holes",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.finite_gap_tail",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.doublet_contrast",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.optical_laws",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.open_compressibility",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "DirtyBH.bose_glass",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "Lattice spacing, elementary charge, ℏ, and k_B are set to 1; distances on ℤ² and Torus L = Fin L × Fin L use the maximum norm (gridDist and radius). Several Lean definitions are totalized outside their physical domain, and all public theorems restrict quantifiers to the physical regime: (1) On Torus L, bond t x y counts ordered nearest-neighbor pairs once for L ≥ 3 (for L = 2 each axis wraps to a single opposite site with weight t rather than 2t, and for L ≤ 1 bond vanishes identically); all thermodynamic and spectral theorems take L → ∞ along Filter.atTop, so L ≥ 3 holds eventually. (2) For the Peierls perturbation phased H J A θ, freePhase takes the real part of Tr(exp(-β H(θ))) before Real.log; for symmetric J and skew-symmetric A (such as bond t and direction a / L), H(θ) is Hermitian and the trace is strictly positive real so taking the real part is exact, while phase_curvature holds for arbitrary nonnegative J and real A because the θ = 0 first derivative of the complex trace is purely imaginary. (3) In transverse, direction a i j uses the shortest signed periodic displacement (taking ±L/2 for even L at antipodal pairs, which never enter bond for L ≥ 3 and enter cos(p * direction (!a) i k) evenly); the transverse wave number sequence p : ℕ → ℝ may approach 0 along arbitrary real numbers rather than only discrete torus momenta 2πm/L. (4) Division by 0 evaluates to 0 in Lean's real division (e.g., pressureL at β = 0 or L = 0, curvature at h = 0, optical density π/E at E ≤ 0 where ENNReal.ofReal maps nonpositive reals to 0, matsubara at ν = 0 when E = 0); all thermodynamic theorems quantify over β > 0 and L → ∞, curvature and low-frequency limits take h ↓ 0, ν ↓ 0, or r ↓ 0 along nhdsWithin 0 (Ioi 0), and zero_transport proves R is concentrated on (0, ∞) (∀ᵐ E ∂R, 0 < E; zero mass on (-∞, 0]) with ∫ E⁻¹ dR < ∞, ∫ E⁻² dR < ∞, and ∫ E⁻³ dR < ∞ so optical R is finite with total mass π K / 2 and zero mass on (-∞, 0]. (5) In boxProbe, limUnder atTop evaluates the β → ∞ limit of the finite-box density correlator paired H β τ_j (n_i) (n_0), which is proved to exist for every finite symmetric Hamiltonian in DirtyBH/Transfer.lean (probe_eq) via spectral cooling; probeVolume n = (4 · 16^(2n))² upper-bounds the squared cardinality of probeSquare n = (-16^n, 16^n)². (6) In thermal_cut and susceptibility_cut, restrictJ D J zeroes all hoppings outside D while retaining exterior diagonal potentials, and subgraph_green proves exact cancellation of the disconnected exterior in both green and susc. (7) Probability-one quantifiers are per fixed parameter tuple, except thermodynamic which gives a single full-measure event simultaneously for all μ ∈ ℝ at each fixed β > 0, and static_stiffness which gives a single full-measure event simultaneously for both axes and all sequences p_L → 0 at fixed (μ, β); in body_spectrum and absence_of_odlro, the nonnegative sequence β : ℕ → ℝ must be chosen prior to sampling ω. (8) No claims are made for pointwise real-axis conductivity exponents, absolute continuity of the optical measure λ, exact logarithmic prefactors, positive-temperature DC conductivity, finite on-site interaction U < ∞, band endpoints μ = ±(W + 4t), or weak disorder t/W > 1/850."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified locally on an x86_64 Linux host (Lean 4.36.0, Mathlib v4.36.0, Lean default kernel, con-ron v4.37.0-rc2, and PalomarSubmission static checks); independent peer review and Palomar Registry acceptance are outside this record."
+  },
+  "alignment": {
+    "targets": [
+      "DirtyBH.local_holes",
+      "DirtyBH.thermal_cut",
+      "DirtyBH.susceptibility_cut",
+      "DirtyBH.subgraph_green",
+      "DirtyBH.number_test",
+      "DirtyBH.susceptibility_tail",
+      "DirtyBH.torus_decay",
+      "DirtyBH.lattice_decay",
+      "DirtyBH.body_spectrum",
+      "DirtyBH.absence_of_odlro",
+      "DirtyBH.finite_cooling",
+      "DirtyBH.central_compressibility",
+      "DirtyBH.four_point",
+      "DirtyBH.charged_spectra",
+      "DirtyBH.both_gaps_zero",
+      "DirtyBH.phase_curvature",
+      "DirtyBH.static_stiffness",
+      "DirtyBH.two_edge_cut",
+      "DirtyBH.current_limits",
+      "DirtyBH.optical_measure",
+      "DirtyBH.zero_transport",
+      "DirtyBH.inverse_cube",
+      "DirtyBH.central_bose_glass",
+      "DirtyBH.optical_upper",
+      "DirtyBH.dipole_lower",
+      "DirtyBH.optical_holes",
+      "DirtyBH.finite_gap_tail",
+      "DirtyBH.doublet_contrast",
+      "DirtyBH.optical_laws",
+      "DirtyBH.open_compressibility",
+      "DirtyBH.bose_glass"
+    ]
+  }
+}
